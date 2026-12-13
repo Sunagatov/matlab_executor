@@ -2,6 +2,8 @@
 
 A Spring Boot web interface for launching MATLAB finite-difference time-domain electromagnetic simulations.
 
+> **Historical example · 2020.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+
 <p>
   <a href="https://buymeacoffee.com/lucky_1uck">
     <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
@@ -53,13 +55,3 @@ completed simulation result through a job API. Runs also share the generated
 `calculateFdtd.m` file, so concurrent jobs are not isolated. The 3D Java command
 and MATLAB function have different argument lists; reconcile them before
 depending on the 3D form.
-
-## ☕ Support the project
-
-If this project helps you learn or build, you can support its development.
-
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
