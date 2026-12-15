@@ -1,14 +1,30 @@
-# MATLAB FDTD Executor
+<div align="center">
+  <h1>MATLAB FDTD Executor</h1>
+  <p><strong>📡 Configure electromagnetic field simulations in a web form and run them in MATLAB.</strong></p>
+  <p>
+    <a href="#local-setup">🧰 Local setup</a> ·
+    <a href="#code-map">🗂️ Code map</a> ·
+    <a href="#current-limits">⚠️ Limits</a> ·
+    <a href="https://github.com/Sunagatov/matlab_executor/issues">🐛 Issues</a>
+  </p>
+  <p>
+    <a href="pom.xml"><img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-357A38?style=flat-square"></a>
+    <a href="src/main/resources/scripts/calculateFdtd1d.m"><img alt="MATLAB" src="https://img.shields.io/badge/MATLAB-245CA6?style=flat-square"></a>
+  </p>
+  <p>
+    <a href="https://buymeacoffee.com/lucky_1uck">
+      <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
+    </a>
+  </p>
+</div>
 
-A Spring Boot web interface for launching MATLAB finite-difference time-domain electromagnetic simulations.
+> 🕰️ **2020 project.** The instructions use the original toolchain. Use an isolated local environment.
 
-> **Historical example · 2020.** The setup below describes the original toolchain. Use an isolated local environment for this project.
+## 🔬 Follow one simulation
 
-<p>
-  <a href="https://buymeacoffee.com/lucky_1uck">
-    <img src="https://img.shields.io/badge/Support_the_project-FFDD00?style=for-the-badge&amp;logo=buymeacoffee&amp;logoColor=black" alt="Support the project" width="260" height="40">
-  </a>
-</p>
+Begin with the one-dimensional case. Compare the fields in [the 1D input model](src/main/java/com/aerospace/university/matlab_executor/model/Fdtd1Darguments.java) with the calculations in [the MATLAB script](src/main/resources/scripts/calculateFdtd1d.m). The [executor service](src/main/java/com/aerospace/university/matlab_executor/service/FdtdExecutorService.java) connects the two.
+
+Once the local MATLAB path is configured, use the same approach to inspect the [2D](src/main/resources/scripts/calculateFdtd2d.m) and [3D](src/main/resources/scripts/calculateFdtd3d.m) scripts. Check the [current limits](#current-limits) before starting a run.
 
 ## What is included
 
